@@ -83,8 +83,6 @@ SQL(Amazon Athena, BigQuery)과 Python을 활용해 **사용자 행동 분석, A
 
 ### Projects
 
-### Projects
-
 **01. 운영 기준 전환 A/B Test**  
 한국과 브라질의 단말군 교차 실험을 통해 NAU Ratio 기반 앱 선정 기준의 성과를 검증했습니다. 기존 기준 대비 CVR이 한국 54%, 브라질 73% 증가했으며, 고객사 승인 후 신규 기준이 정식 채택되어 전 권역에 확대 적용되었습니다.
 
